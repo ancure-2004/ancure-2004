@@ -1,0 +1,54 @@
+<svg width="900" height="170" viewBox="0 0 900 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1a1b27"/>
+      <stop offset="55%" stop-color="#1e2030"/>
+      <stop offset="100%" stop-color="#24283b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7aa2f7"/>
+      <stop offset="50%" stop-color="#bb9af7"/>
+      <stop offset="100%" stop-color="#7dcfff"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.82" cy="0.25" r="0.45">
+      <stop offset="0%" stop-color="#bb9af7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#bb9af7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.15" cy="0.85" r="0.45">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#7aa2f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#3b4261" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <rect width="900" height="170" rx="12" fill="url(#bg)"/>
+  <rect width="900" height="170" rx="12" fill="url(#grid)"/>
+  <rect width="900" height="170" rx="12" fill="url(#glow1)"/>
+  <rect width="900" height="170" rx="12" fill="url(#glow2)"/>
+  <rect x="0" y="166" width="900" height="4" rx="2" fill="url(#accent)"/>
+
+  <!-- Terminal badge pill -->
+  <rect x="44" y="28" width="236" height="26" rx="13" fill="#292e42" stroke="#3b4261" stroke-width="1"/>
+  <circle cx="60" cy="41" r="4" fill="#9ece6a"/>
+  <text x="72" y="45" fill="#a9b1d6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">OPEN TO REMOTE &amp; DELHI NCR</text>
+
+  <!-- Main name -->
+  <text x="44" y="102" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.8">Ankur Tyagi</text>
+
+  <!-- Subtitle -->
+  <text x="44" y="134" fill="#9aa5ce" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="500">Full-Stack &amp; AI Systems Engineer  ·  TypeScript · Node.js · React · FastAPI · MCP · .NET</text>
+
+  <!-- Subtle right-side code motif -->
+  <g opacity="0.88">
+    <rect x="650" y="34" width="208" height="102" rx="10" fill="#16161e" stroke="#3b4261" stroke-width="1"/>
+    <circle cx="668" cy="50" r="3.5" fill="#f7768e"/>
+    <circle cx="680" cy="50" r="3.5" fill="#e0af68"/>
+    <circle cx="692" cy="50" r="3.5" fill="#9ece6a"/>
+    <text x="666" y="75" fill="#7aa2f7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">$ guild run</text>
+    <text x="666" y="94" fill="#9ece6a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">✓ sandbox: bwrap/seatbelt</text>
+    <text x="666" y="111" fill="#bb9af7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">✓ gate: 267/267 passing</text>
+    <text x="666" y="128" fill="#7dcfff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">→ PR ready with evidence</text>
+  </g>
+</svg>
