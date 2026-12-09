@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" width="100%" alt="Hey, I'm Ankur - Full-Stack & AI Systems Engineer" />
+  <img src="./banner.webp" width="100%" alt="Hey, I'm Ankur - Full-Stack & AI Systems Engineer" />
 </p>
 
 <br />
