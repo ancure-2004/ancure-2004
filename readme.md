@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:312e81&height=165&section=header&text=Ankur%20Tyagi&fontSize=44&fontColor=f8fafc&fontAlignY=38&desc=Full-Stack%20%26%20AI%20Systems%20Engineer&descAlignY=62&descSize=16&descColor=94a3b8" width="100%" alt="Ankur Tyagi" />
+  <img src="./banner.svg" width="100%" alt="Ankur Tyagi - Full-Stack & AI Systems Engineer" />
 </div>
 
 <p align="center">
