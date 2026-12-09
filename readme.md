@@ -1,36 +1,63 @@
+<h1 align="center">Hey, I'm Ankur 👋</h1>
+
+<p align="center">
+  <strong>Full-Stack &amp; AI Systems Engineer</strong> · Building scalable web apps, developer tools &amp; agentic AI systems.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ankur-tyagi2004/" target="blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ankur2004tyagi@gmail.com"><img align="center" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.leetcode.com/ancure_2004" target="blank"><img align="center" src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://www.hackerrank.com/ancure_2004" target="blank"><img align="center" src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
+  <a href="https://auth.geeksforgeeks.org/user/ankur200399a/profile" target="blank"><img align="center" src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" /></a>
+</p>
+
+---
+
+### 💻 Technology Stack
+
+<p align="center">
+  <!-- Languages -->
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="60" />
+  <img src="https://media3.giphy.com/media/ln7z2eWriiQAllfVcn/200w.webp" alt="JavaScript" width="60" />
+  <img src="https://i.giphy.com/media/LMt9638dO8dftAjtco/200.webp" alt="Python" width="60" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="60" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="60" />
+
+  <!-- Frameworks & Backend -->
+  <img src="https://i.giphy.com/media/eNAsjO55tPbgaor7ma/200w.webp" alt="React.js" width="60" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" width="60" />
+  <img src="https://user-images.githubusercontent.com/43292234/179796795-66b680c9-89db-4199-9fa7-336bc4aecd7b.gif" alt="Node.js" width="60" />
+  <img src="https://media.giphy.com/media/wMGYl0PHrdazsC5HGQ/giphy.gif" alt="Express.js" width="60" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="60" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original.svg" alt=".NET" width="60" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" width="60" />
+
+  <!-- Databases & Caching -->
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="60" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" width="60" />
+  <img src="https://media.giphy.com/media/tAjb5pyCEBhEb8jWxC/giphy.gif" alt="MongoDB" width="60" />
+  <img src="https://media.giphy.com/media/W71QxkQgCDM1WJYdFz/giphy.gif" alt="MySQL" width="60" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="60" />
+
+  <!-- Tools & Infra -->
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="60" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/playwright/playwright-original.svg" alt="Playwright" width="60" />
+  <img src="https://media.giphy.com/media/kH1DBkPNyZPOk0BxrM/giphy.gif" alt="Git" width="68" />
+  <img src="https://i.giphy.com/media/KzJkzjggfGN5Py6nkT/200.webp" alt="GitHub" width="60" />
+  <img src="https://media.giphy.com/media/Vc64hRodlWNoj3sMxu/giphy.gif" alt="Ubuntu" width="60" />
+  <img src="https://i.giphy.com/media/IdyAQJVN2kVPNUrojM/200.webp" alt="VS Code" width="60" />
+</p>
+
+---
+
+### 📊 GitHub Activity
+
 <div align="center">
-  <img src="./banner.svg" width="100%" alt="Ankur Tyagi - Full-Stack & AI Systems Engineer" />
+  <img width="42%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ancure-2004&theme=github_dark" alt="GitHub Stats" />
+  <img width="42%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ancure-2004&theme=github_dark&utcOffset=5" alt="Productive Time" />
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ankur-tyagi2004/"><img src="https://img.shields.io/badge/LinkedIn-ankur--tyagi2004-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:ankur2004tyagi@gmail.com"><img src="https://img.shields.io/badge/Email-ankur2004tyagi%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.npmjs.com/package/guildhall-cli"><img src="https://img.shields.io/npm/v/guildhall-cli/beta?style=for-the-badge&logo=npm&label=guildhall-cli&color=10B981" alt="guildhall-cli on npm" /></a>
-</p>
-
-<br />
-
-- Shipping **[Guildhall](https://github.com/ancure-2004/guildhall)** - headless AI coding agent orchestrator with OS sandboxing (`bubblewrap` / Seatbelt) and deterministic test gates.
-- Building **[Herald](https://github.com/ancure-2004/herald-agent)** - multi-agent operations engine with a native MCP v2.0.0 server (11 tools) and Hybrid RAG copilot.
-- Ex-**Cognizant** Full-Stack `.NET` & React Intern (Chennai) · **700+ DSA** solved · B.Tech CSE '26 · Open to **Remote & Delhi NCR** engineering roles.
-
----
-
-### Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,cs,cpp,react,nextjs,nodejs,express,fastapi,dotnet,tailwind,postgres,mongodb,redis,docker,git,githubactions,linux,vscode&perline=10" alt="Tech Stack" />
-</p>
-
----
-
-### GitHub Activity
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ancure-2004&theme=tokyonight" width="100%" alt="GitHub Contribution Graph" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ancure-2004&theme=tokyonight&hide_border=true" height="175" alt="GitHub Streak" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ancure-2004&theme=tokyonight" height="175" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com/?user=ancure-2004&theme=graywhite" alt="GitHub Streak" />
 </p>
