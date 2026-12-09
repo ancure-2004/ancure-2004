@@ -1,115 +1,47 @@
-<a href="https://ankurtyagi.vercel.app">
-  <img 
-    width="100%"
-    src="/ankur_hero.gif"
-  />
-</a>
+# Ankur Tyagi
+
+**Full-Stack & AI Systems Engineer** - TypeScript, Node.js, React/Next.js, Python/FastAPI, AI Agents & MCP, and enterprise C# / ASP.NET / SQL Server.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ankur--tyagi2004-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankur-tyagi2004/)
+[![Email](https://img.shields.io/badge/Email-ankur2004tyagi%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ankur2004tyagi@gmail.com)
+[![Location](https://img.shields.io/badge/Delhi%20NCR%2C%20India-Open%20to%20Remote%20%26%20Full--Time-10B981?style=flat-square)](#)
 
 ---
 
-</div>
+### What I Build
 
+I build full-stack web applications and deterministic AI agent systems with real engineering guardrails - OS sandboxing, automated test gates, MCP tool servers, and clean backend APIs.
 
-<!-- Typing Animation -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Architects+Daughter&center=true&vCenter=true&duration=3500&color=%2338C2FF&size=40&height=130&width=800&lines=Heyyyy!+I'm+Ankur+Tyagi+%3C3;Software+Developer+;Welcome+to+my+profile+!">
-</p>
+- **Recently:** Completed a 5-month **Full-Stack .NET & React Internship at Cognizant** (Chennai, Feb - Jun 2026) and shipped **[guildhall-cli@beta](https://www.npmjs.com/package/guildhall-cli)** on npm.
+- **Currently:** Open to **Full-Stack / AI Systems Engineering** roles (immediate joiner - Remote or Delhi NCR).
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-</p>
-<table align="right">
-  <tr>
-    <td>
-      <img alt="coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-     💡 Currently working on <strong>Zephyros</strong>, an AI code editor.
-    </td>
-  </tr>
-</table>
+---
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ancure-2004&label=Profile%20views&color=0e75b6&style=flat" alt="ancure-2004" /> </p>
+### Featured Projects
 
-- 👋 Hi, I’m Ankur Tyagi, a passionate developer exploring Full-Stack Development, AI, and Open Source.
+| Project | What It Does | Core Stack |
+| --- | --- | --- |
+| **[Guildhall](https://github.com/ancure-2004/guildhall)** ([npm `@beta`](https://www.npmjs.com/package/guildhall-cli)) | Headless AI coding agent orchestrator (`claude-code`, `opencode`, `agy`) with zero supervisor tokens, OS sandboxing (`bubblewrap` / macOS Seatbelt), Red-on-Base Seam test gates, and 267+ automated tests on CI. | TypeScript, Node.js, Linux `bwrap`, Seatbelt, GitHub Actions |
+| **[Herald Agent](https://github.com/ancure-2004/herald-agent)** | Multi-Agent Operations Engine with a native **MCP v2.0.0** server (11 agent tools), Hybrid RAG (vector + BM25) copilot, cross-process DB locking, SSE telemetry, and Playwright + FFmpeg demo generation. | Next.js, TypeScript, FastAPI, Python, SQLAlchemy, MCP, Playwright |
+| **[AI-Powered LMS](https://github.com/ancure-2004/Learning-Management-System)** | Full-stack Learning Management System with course/assignment/attendance workflows and a Python/FastAPI constraint-based engine for conflict-free academic timetable generation. | React, Node.js, Express, MongoDB, Python, FastAPI |
+| **[ClinicFlow](https://github.com/ancure-2004/Clinicflow-Patient-Scheduling-and-resource-optimization-system)** | Outpatient Scheduling & Resource Management System built during my Cognizant internship for patient appointments, clinician schedules, and clinic resource allocation. | C#, ASP.NET, React, SQL Server |
 
-- 💻 Skilled in MERN Stack, React Native, Firebase, and SQL.
+---
 
-- 🌱 Currently building AI-powered applications and learning data structures & algorithms.
+### Core Stack
 
-- 🤝 Open to collaborations on impactful projects and open-source contributions.
+- **Languages:** TypeScript, JavaScript, Python, C#, C++, SQL
+- **Frontend:** React.js, Next.js, Tailwind CSS
+- **Backend & APIs:** Node.js, Express.js, FastAPI, ASP.NET, REST APIs, SSE, Socket.IO
+- **AI & Agents:** Model Context Protocol (MCP), LLM Tool Use, Hybrid RAG (Vector + BM25), Agent Orchestration
+- **Databases & Caching:** PostgreSQL, SQL Server, SQLite, MongoDB, MySQL, Redis
+- **Infra & Testing:** Git, GitHub Actions CI, Docker, Linux (`bubblewrap`), Playwright, Jira
 
-- ⚡ Fun fact: I love turning ideas into real-world applications.
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/ankur-tyagi2004" target="blank"><img align="center" src="https://user-images.githubusercontent.com/74038190/235294012-0a55e343-37ad-4b0f-924f-c8431d9d2483.gif" alt="ankur-tyagi2004" width="50" /></a>
-<a href="https://www.hackerrank.com/ancure_2004" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="ancure_2004" height="30" width="50" /></a>
-<a href="https://www.leetcode.com/ancure_2004" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="ancure_2004" height="30" width="50" /></a>
-<a href="https://auth.geeksforgeeks.org/user/ankur200399a/profile" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="ankur200399a/profile" height="30" width="50" /></a>
-<a href="https://codolio.com/profile/ancure_2004" target="blank">
-    <img align="center" src="https://media.licdn.com/dms/image/v2/D4D22AQGv29nE_F_HRg/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1724164365236?e=2147483647&v=beta&t=-AwUx7FTMbXcypoZrZ0SmmEo6so1gb0R1UhiuZ224qI" alt="ankur" height="50" width="50" />
-</a>
-</p>
-<a href="https://ankurtyagi.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=globe&logoColor=white" alt="Portfolio" />
-</a>
+### Highlights
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-</p>
-
-### 💻 Technology Stack
-
-<p align="center">
-  <!-- Languages -->
-  <img src="https://media.giphy.com/media/klcm8qtSNNcmJZxk9B/giphy.gif" alt="C" width="90"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="90"/>
-  <img src="https://i.giphy.com/media/LMt9638dO8dftAjtco/200.webp" alt="Python" width="90"/>
-  <img src="https://media.giphy.com/media/XAxylRMCdpbEWUAvr8/giphy.gif" alt="HTML" width="90"/>
-  <img src="https://media.giphy.com/media/fsEaZldNC8A1PJ3mwp/giphy.gif" alt="CSS" width="90"/>
-  <img src="https://media3.giphy.com/media/ln7z2eWriiQAllfVcn/200w.webp" alt="JavaScript" width="90"/>
-
-  <!-- Frameworks & Tools -->
-  <img src="https://media.giphy.com/media/wMGYl0PHrdazsC5HGQ/giphy.gif" alt="Express.js" width="90"/>
-  <img src="https://i.giphy.com/media/eNAsjO55tPbgaor7ma/200w.webp" alt="React.js" width="90"/>
-  <img src="https://media.giphy.com/media/Sr8xDpMwVKOHUWDVRD/giphy.gif" alt="Bootstrap" width="90"/>
-  <img src="https://i.giphy.com/media/KzJkzjggfGN5Py6nkT/200.webp" alt="GitHub" width="90"/>
-  <img src="https://i.giphy.com/media/IdyAQJVN2kVPNUrojM/200.webp" alt="VS Code" width="90"/>
-  <img src="https://media.giphy.com/media/W71QxkQgCDM1WJYdFz/giphy.gif" alt="MySQL" width="90"/>
-  <img src="https://user-images.githubusercontent.com/43292234/179796795-66b680c9-89db-4199-9fa7-336bc4aecd7b.gif" alt="Node.js" width="90"/>
-  <img src="https://media.giphy.com/media/Ri2TUcKlaOcaDBxFpY/giphy.gif" alt="Firebase" width="100"/>
-  <img src="https://cdn.worldvectorlogo.com/logos/redux.svg" alt="Redux" width="80"/>
-  <img src="https://media.giphy.com/media/kH1DBkPNyZPOk0BxrM/giphy.gif" alt="Git" width="110"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="SASS" width="80"/>
-  <img src="https://media.giphy.com/media/UWt0rhp21JgLwoeFQP/giphy.gif" alt="Sublime Text" width="80"/>
-  <img src="https://media.giphy.com/media/tAjb5pyCEBhEb8jWxC/giphy.gif" alt="MongoDB" width="90"/>
-  <img src="https://github.com/LakshaySK106/LakshaySK106/blob/main/the_json.png?raw=true" alt="JSON" width="90"/>
-  <img src="https://media.giphy.com/media/Vc64hRodlWNoj3sMxu/giphy.gif" alt="Ubuntu" width="90"/>
-  <img src="https://media.giphy.com/media/cYU6YcPE5YlJxh6otp/giphy.gif" alt="PyCharm" width="90"/>
-  <img src="https://cdn.iconscout.com/icon/free/png-256/markdown-3630174-3031306.png" alt="Markdown" width="90"/>
-</p>
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-</p>
-
-<br>
-
-## 📊 GitHub Analytics
-<div align="center">
-<div align="center">
-  <img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ancure-2004&theme=github_dark" />
-  <img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ancure-2004&theme=github_dark&utcOffset=5" />
-</div>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ancure-2004&theme=graywhite" alt="GitHub Streak" />
-</p>
-</div>
-
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" height=0.4/>
-
-<p align="center">⚠️ This README is uniquely designed by <strong>Ankur Tyagi</strong>.
+- **Cognizant Technology Solutions** - Internship Trainee (Feb 2026 - Jun 2026, Chennai): C#, ASP.NET, SQL Server, React, Microservices, Design Patterns, Agile/Jira.
+- **Open Source Connect India (OSCI)** - Contributor (Aug 2025 - Oct 2025): React/Next.js UI & auth integration PRs.
+- **Problem Solving:** 700+ DSA problems solved (LeetCode, GFG, Coding Ninjas) | 5-star HackerRank (C++, Python).
+- **Certifications:** Postman API Fundamentals Student Expert | Oracle Database Programming with SQL.
