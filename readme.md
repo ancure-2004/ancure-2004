@@ -1,47 +1,36 @@
-# Ankur Tyagi
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:312e81&height=165&section=header&text=Ankur%20Tyagi&fontSize=44&fontColor=f8fafc&fontAlignY=38&desc=Full-Stack%20%26%20AI%20Systems%20Engineer&descAlignY=62&descSize=16&descColor=94a3b8" width="100%" alt="Ankur Tyagi" />
+</div>
 
-**Full-Stack & AI Systems Engineer** - TypeScript, Node.js, React/Next.js, Python/FastAPI, AI Agents & MCP, and enterprise C# / ASP.NET / SQL Server.
+<p align="center">
+  <a href="https://www.linkedin.com/in/ankur-tyagi2004/"><img src="https://img.shields.io/badge/LinkedIn-ankur--tyagi2004-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ankur2004tyagi@gmail.com"><img src="https://img.shields.io/badge/Email-ankur2004tyagi%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.npmjs.com/package/guildhall-cli"><img src="https://img.shields.io/npm/v/guildhall-cli/beta?style=for-the-badge&logo=npm&label=guildhall-cli&color=10B981" alt="guildhall-cli on npm" /></a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ankur--tyagi2004-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankur-tyagi2004/)
-[![Email](https://img.shields.io/badge/Email-ankur2004tyagi%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ankur2004tyagi@gmail.com)
-[![Location](https://img.shields.io/badge/Delhi%20NCR%2C%20India-Open%20to%20Remote%20%26%20Full--Time-10B981?style=flat-square)](#)
+<br />
 
----
-
-### What I Build
-
-I build full-stack web applications and deterministic AI agent systems with real engineering guardrails - OS sandboxing, automated test gates, MCP tool servers, and clean backend APIs.
-
-- **Recently:** Completed a 5-month **Full-Stack .NET & React Internship at Cognizant** (Chennai, Feb - Jun 2026) and shipped **[guildhall-cli@beta](https://www.npmjs.com/package/guildhall-cli)** on npm.
-- **Currently:** Open to **Full-Stack / AI Systems Engineering** roles (immediate joiner - Remote or Delhi NCR).
-
----
-
-### Featured Projects
-
-| Project | What It Does | Core Stack |
-| --- | --- | --- |
-| **[Guildhall](https://github.com/ancure-2004/guildhall)** ([npm `@beta`](https://www.npmjs.com/package/guildhall-cli)) | Headless AI coding agent orchestrator (`claude-code`, `opencode`, `agy`) with zero supervisor tokens, OS sandboxing (`bubblewrap` / macOS Seatbelt), Red-on-Base Seam test gates, and 267+ automated tests on CI. | TypeScript, Node.js, Linux `bwrap`, Seatbelt, GitHub Actions |
-| **[Herald Agent](https://github.com/ancure-2004/herald-agent)** | Multi-Agent Operations Engine with a native **MCP v2.0.0** server (11 agent tools), Hybrid RAG (vector + BM25) copilot, cross-process DB locking, SSE telemetry, and Playwright + FFmpeg demo generation. | Next.js, TypeScript, FastAPI, Python, SQLAlchemy, MCP, Playwright |
-| **[AI-Powered LMS](https://github.com/ancure-2004/Learning-Management-System)** | Full-stack Learning Management System with course/assignment/attendance workflows and a Python/FastAPI constraint-based engine for conflict-free academic timetable generation. | React, Node.js, Express, MongoDB, Python, FastAPI |
-| **[ClinicFlow](https://github.com/ancure-2004/Clinicflow-Patient-Scheduling-and-resource-optimization-system)** | Outpatient Scheduling & Resource Management System built during my Cognizant internship for patient appointments, clinician schedules, and clinic resource allocation. | C#, ASP.NET, React, SQL Server |
+- Shipping **[Guildhall](https://github.com/ancure-2004/guildhall)** - headless AI coding agent orchestrator with OS sandboxing (`bubblewrap` / Seatbelt) and deterministic test gates.
+- Building **[Herald](https://github.com/ancure-2004/herald-agent)** - multi-agent operations engine with a native MCP v2.0.0 server (11 tools) and Hybrid RAG copilot.
+- Ex-**Cognizant** Full-Stack `.NET` & React Intern (Chennai) · **700+ DSA** solved · B.Tech CSE '26 · Open to **Remote & Delhi NCR** engineering roles.
 
 ---
 
-### Core Stack
+### Tech Stack
 
-- **Languages:** TypeScript, JavaScript, Python, C#, C++, SQL
-- **Frontend:** React.js, Next.js, Tailwind CSS
-- **Backend & APIs:** Node.js, Express.js, FastAPI, ASP.NET, REST APIs, SSE, Socket.IO
-- **AI & Agents:** Model Context Protocol (MCP), LLM Tool Use, Hybrid RAG (Vector + BM25), Agent Orchestration
-- **Databases & Caching:** PostgreSQL, SQL Server, SQLite, MongoDB, MySQL, Redis
-- **Infra & Testing:** Git, GitHub Actions CI, Docker, Linux (`bubblewrap`), Playwright, Jira
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,py,cs,cpp,react,nextjs,nodejs,express,fastapi,dotnet,tailwind,postgres,mongodb,redis,docker,git,githubactions,linux,vscode&perline=10" alt="Tech Stack" />
+</p>
 
 ---
 
-### Highlights
+### GitHub Activity
 
-- **Cognizant Technology Solutions** - Internship Trainee (Feb 2026 - Jun 2026, Chennai): C#, ASP.NET, SQL Server, React, Microservices, Design Patterns, Agile/Jira.
-- **Open Source Connect India (OSCI)** - Contributor (Aug 2025 - Oct 2025): React/Next.js UI & auth integration PRs.
-- **Problem Solving:** 700+ DSA problems solved (LeetCode, GFG, Coding Ninjas) | 5-star HackerRank (C++, Python).
-- **Certifications:** Postman API Fundamentals Student Expert | Oracle Database Programming with SQL.
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ancure-2004&theme=tokyonight" width="100%" alt="GitHub Contribution Graph" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ancure-2004&theme=tokyonight&hide_border=true" height="175" alt="GitHub Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ancure-2004&theme=tokyonight" height="175" alt="GitHub Stats" />
+</p>
